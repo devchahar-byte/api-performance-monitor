@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-08T09:27:42.716546+00:00",
+  "generated_at": "2026-12-08T21:30:20.498944+00:00",
   "summary": {
     "total_endpoints": 4,
     "overall_uptime_pct": 100.0,
-    "overall_avg_latency_ms": 376.44,
+    "overall_avg_latency_ms": 384.62,
     "total_checks_recorded": 4
   },
   "endpoints": [
@@ -15,20 +15,20 @@
       "successful_checks": 1,
       "failed_checks": 0,
       "uptime_percentage": 100.0,
-      "avg_response_ms": 41.33,
-      "min_response_ms": 41.33,
-      "max_response_ms": 41.33,
-      "p50": 41.33,
-      "p90": 41.33,
-      "p95": 41.33,
-      "p99": 41.33,
+      "avg_response_ms": 45.57,
+      "min_response_ms": 45.57,
+      "max_response_ms": 45.57,
+      "p50": 45.57,
+      "p90": 45.57,
+      "p95": 45.57,
+      "p99": 45.57,
       "status_codes": {
         "200": 1
       },
       "latest_status": "UP",
       "latest_status_code": 200,
-      "latest_response_ms": 41.33,
-      "last_checked": "2026-12-08T09:27:40.642094"
+      "latest_response_ms": 45.57,
+      "last_checked": "2026-12-08T21:30:18.356679"
     },
     {
       "endpoint_id": 2,
@@ -38,20 +38,20 @@
       "successful_checks": 1,
       "failed_checks": 0,
       "uptime_percentage": 100.0,
-      "avg_response_ms": 27.3,
-      "min_response_ms": 27.3,
-      "max_response_ms": 27.3,
-      "p50": 27.3,
-      "p90": 27.3,
-      "p95": 27.3,
-      "p99": 27.3,
+      "avg_response_ms": 40.12,
+      "min_response_ms": 40.12,
+      "max_response_ms": 40.12,
+      "p50": 40.12,
+      "p90": 40.12,
+      "p95": 40.12,
+      "p99": 40.12,
       "status_codes": {
         "200": 1
       },
       "latest_status": "UP",
       "latest_status_code": 200,
-      "latest_response_ms": 27.3,
-      "last_checked": "2026-12-08T09:27:40.674189"
+      "latest_response_ms": 40.12,
+      "last_checked": "2026-12-08T21:30:18.404589"
     },
     {
       "endpoint_id": 3,
@@ -61,20 +61,20 @@
       "successful_checks": 1,
       "failed_checks": 0,
       "uptime_percentage": 100.0,
-      "avg_response_ms": 224.68,
-      "min_response_ms": 224.68,
-      "max_response_ms": 224.68,
-      "p50": 224.68,
-      "p90": 224.68,
-      "p95": 224.68,
-      "p99": 224.68,
+      "avg_response_ms": 234.41,
+      "min_response_ms": 234.41,
+      "max_response_ms": 234.41,
+      "p50": 234.41,
+      "p90": 234.41,
+      "p95": 234.41,
+      "p99": 234.41,
       "status_codes": {
         "200": 1
       },
       "latest_status": "UP",
       "latest_status_code": 200,
-      "latest_response_ms": 224.68,
-      "last_checked": "2026-12-08T09:27:40.901383"
+      "latest_response_ms": 234.41,
+      "last_checked": "2026-12-08T21:30:18.642193"
     },
     {
       "endpoint_id": 4,
@@ -84,20 +84,20 @@
       "successful_checks": 1,
       "failed_checks": 0,
       "uptime_percentage": 100.0,
-      "avg_response_ms": 1212.47,
-      "min_response_ms": 1212.47,
-      "max_response_ms": 1212.47,
-      "p50": 1212.47,
-      "p90": 1212.47,
-      "p95": 1212.47,
-      "p99": 1212.47,
+      "avg_response_ms": 1218.37,
+      "min_response_ms": 1218.37,
+      "max_response_ms": 1218.37,
+      "p50": 1218.37,
+      "p90": 1218.37,
+      "p95": 1218.37,
+      "p99": 1218.37,
       "status_codes": {
         "200": 1
       },
       "latest_status": "UP",
       "latest_status_code": 200,
-      "latest_response_ms": 1212.47,
-      "last_checked": "2026-12-08T09:27:42.117230"
+      "latest_response_ms": 1218.37,
+      "last_checked": "2026-12-08T21:30:19.884371"
     }
   ],
   "recent_checks": [
@@ -107,14 +107,14 @@
       "endpoint_name": "HTTPBin Delay Simulation (Slow)",
       "endpoint_url": "https://httpbin.org/delay/1",
       "status_code": 200,
-      "response_time_ms": 1212.47,
+      "response_time_ms": 1218.37,
       "dns_time_ms": null,
-      "ttfb_ms": 1212.35,
+      "ttfb_ms": 1218.22,
       "is_success": true,
       "error_type": null,
       "error_message": null,
-      "content_length": 319,
-      "checked_at": "2026-12-08T09:27:42.117230"
+      "content_length": 317,
+      "checked_at": "2026-12-08T21:30:19.884371"
     },
     {
       "id": 3,
@@ -122,14 +122,14 @@
       "endpoint_name": "HTTPBin Status 200 Check",
       "endpoint_url": "https://httpbin.org/status/200",
       "status_code": 200,
-      "response_time_ms": 224.68,
+      "response_time_ms": 234.41,
       "dns_time_ms": null,
-      "ttfb_ms": 224.58,
+      "ttfb_ms": 234.29,
       "is_success": true,
       "error_type": null,
       "error_message": null,
       "content_length": 0,
-      "checked_at": "2026-12-08T09:27:40.901383"
+      "checked_at": "2026-12-08T21:30:18.642193"
     },
     {
       "id": 2,
@@ -137,14 +137,14 @@
       "endpoint_name": "JSONPlaceholder Users API",
       "endpoint_url": "https://jsonplaceholder.typicode.com/users",
       "status_code": 200,
-      "response_time_ms": 27.3,
+      "response_time_ms": 40.12,
       "dns_time_ms": null,
-      "ttfb_ms": 27.15,
+      "ttfb_ms": 39.88,
       "is_success": true,
       "error_type": null,
       "error_message": null,
       "content_length": 5645,
-      "checked_at": "2026-12-08T09:27:40.674189"
+      "checked_at": "2026-12-08T21:30:18.404589"
     },
     {
       "id": 1,
@@ -152,14 +152,14 @@
       "endpoint_name": "JSONPlaceholder Posts API",
       "endpoint_url": "https://jsonplaceholder.typicode.com/posts/1",
       "status_code": 200,
-      "response_time_ms": 41.33,
+      "response_time_ms": 45.57,
       "dns_time_ms": null,
-      "ttfb_ms": 41.18,
+      "ttfb_ms": 45.4,
       "is_success": true,
       "error_type": null,
       "error_message": null,
       "content_length": 292,
-      "checked_at": "2026-12-08T09:27:40.642094"
+      "checked_at": "2026-12-08T21:30:18.356679"
     }
   ],
   "insights": [
@@ -167,7 +167,7 @@
       "severity": "HEALTHY",
       "category": "PERFORMANCE",
       "title": "Optimal Performance on 'JSONPlaceholder Posts API'",
-      "description": "Stable 100.0% uptime with swift 41.33ms p95 latency.",
+      "description": "Stable 100.0% uptime with swift 45.57ms p95 latency.",
       "recommendation": "Current performance adheres strictly to production SLA standards.",
       "endpoint_url": "https://jsonplaceholder.typicode.com/posts/1"
     },
@@ -175,7 +175,7 @@
       "severity": "HEALTHY",
       "category": "PERFORMANCE",
       "title": "Optimal Performance on 'JSONPlaceholder Users API'",
-      "description": "Stable 100.0% uptime with swift 27.3ms p95 latency.",
+      "description": "Stable 100.0% uptime with swift 40.12ms p95 latency.",
       "recommendation": "Current performance adheres strictly to production SLA standards.",
       "endpoint_url": "https://jsonplaceholder.typicode.com/users"
     },
@@ -183,7 +183,7 @@
       "severity": "HEALTHY",
       "category": "PERFORMANCE",
       "title": "Optimal Performance on 'HTTPBin Status 200 Check'",
-      "description": "Stable 100.0% uptime with swift 224.68ms p95 latency.",
+      "description": "Stable 100.0% uptime with swift 234.41ms p95 latency.",
       "recommendation": "Current performance adheres strictly to production SLA standards.",
       "endpoint_url": "https://httpbin.org/status/200"
     },
@@ -191,7 +191,7 @@
       "severity": "WARNING",
       "category": "LATENCY",
       "title": "Elevated p95 Latency on 'HTTPBin Delay Simulation (Slow)'",
-      "description": "p95 latency is 1212.47ms (avg 1212.47ms). Users on slow connections may experience noticeable delay.",
+      "description": "p95 latency is 1218.37ms (avg 1218.37ms). Users on slow connections may experience noticeable delay.",
       "recommendation": "Enable gzip/brotli compression and evaluate payload response payloads.",
       "endpoint_url": "https://httpbin.org/delay/1"
     }
