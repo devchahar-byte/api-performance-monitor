@@ -1,5 +1,5 @@
 id,endpoint_id,endpoint_name,status_code,response_time_ms,ttfb_ms,is_success,error_type,checked_at
-4,4,HTTPBin Delay Simulation (Slow),200,1124.68,1124.53,True,,2026-12-22T07:13:44.959661
-3,3,HTTPBin Status 200 Check,200,138.41,138.3,True,,2026-12-22T07:13:43.831653
-2,2,JSONPlaceholder Users API,200,33.25,33.03,True,,2026-12-22T07:13:43.690253
-1,1,JSONPlaceholder Posts API,200,63.16,62.95,True,,2026-12-22T07:13:43.651320
+4,4,HTTPBin Delay Simulation (Slow),200,1159.86,1159.73,True,,2026-12-22T15:11:21.659842
+3,3,HTTPBin Status 200 Check,200,178.83,178.71,True,,2026-12-22T15:11:20.496827
+2,2,JSONPlaceholder Users API,200,42.36,42.13,True,,2026-12-22T15:11:20.314029
+1,1,JSONPlaceholder Posts API,200,89.37,89.18,True,,2026-12-22T15:11:20.227003
